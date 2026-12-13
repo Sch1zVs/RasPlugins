@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121117">
+    <meta name="author" content="Sch1zVs">
+    <meta name="description" content="RasCore — komendy, permisje i wymagania pluginu narzędziowego dla serwerów Paper.">
+    <title>RasCore — komendy, permisje i pobieranie | RasPlugins</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css?v=6">
+    <noscript><style>.is-locked{opacity:1;cursor:pointer}</style></noscript>
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top">
+    <div class="page-wipe" aria-hidden="true"><i style="--i:3"></i><i style="--i:2"></i><i style="--i:1"></i><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><b>R</b></div>
+    <div class="page-glow page-glow-top" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="RasPlugins — strona główna"><span class="brand-mark">R</span><span>Ras<span class="brand-light">Plugins</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-menu-toggle><span></span><span></span><span class="sr-only">Menu</span></button>
+      <nav class="nav" id="main-nav" data-nav>
+        <a href="index.html#projects">Wszystkie pluginy</a>
+        <a href="#komendy">Komendy</a>
+        <a href="#permisje">Permisje</a>
+        <a class="nav-cta" href="#pobierz"><span>Pobieranie</span><span aria-hidden="true">↓</span></a>
+      </nav>
+    </header>
+    <main class="doc section-wrap">
+      <a class="doc-back" href="index.html#projects">← Wszystkie pluginy</a>
+      <header class="doc-head">
+        <div>
+          <p class="section-kicker">/ PLUGIN 01</p>
+          <h1>RasCore <span class="project-version">v1.2</span></h1>
+          <p class="doc-lead">Plugin narzędziowy dla serwerów Paper w różowo-białej kolorystyce. Panel GUI, teleporty, ekonomia, rangi, czat i narzędzia administracyjne w jednym miejscu.</p>
+        </div>
+        <dl class="doc-facts"><div><dt>Autor</dt><dd>Sch1zVs</dd></div><div><dt>Wersja</dt><dd>1.2</dd></div><div><dt>Platforma</dt><dd>Paper 26.2+</dd></div><div><dt>Java</dt><dd>25</dd></div><div><dt>Wymaga</dt><dd>RasVault</dd></div><div><dt>Plik</dt><dd>RasCore-1.2.jar</dd></div></dl>
+      </header>
+      <div class="doc-layout">
+        <nav class="doc-toc" aria-label="Spis treści">
+          <a href="#opis">Opis</a><a href="#komendy">Komendy</a><a href="#permisje">Permisje</a><a href="#pliki">Pliki i konfiguracja</a><a href="#pobierz">Pobieranie</a>
+        </nav>
+        <div class="doc-body">
+          <section class="doc-section" id="opis"><h2>Opis</h2><ul class="doc-list"><li>Panel /ras (aliasy /menu i /gui) oraz pomoc /pomoc i /help.</li><li>Spawn, domy (siedem miejsc w GUI), warpy ze stronami, /tpa, /tpahere, /tpaccept i /tpdeny. Ruch klawiszami WASD anuluje odliczanie teleportu, obrót kamerą nie.</li><li>Prywatne wiadomości, rangi i formatowanie czatu.</li><li>Saldo, płatności i zestawy (kity) z osobnym GUI.</li><li>AFK, lista graczy online, leczenie, latanie, narzędzia GUI i AntyLogOut.</li><li>Komendy administracyjne, /helpop, podgląd ekwipunku i enderchesta, teleporty graczy i ustawianie pory dnia.</li></ul></section>
+          <section class="doc-section" id="komendy"><h2>Komendy</h2><p class="doc-note">Sprawdź, jakie komendy dodaje plugin i jakiej permisji wymagają.</p><div class="doc-table"><div class="doc-row head"><span>Komenda</span><span>Działanie</span><span>Permisja</span></div><div class="doc-row"><code>/ras  /menu  /gui</code><p>Panel RasCore</p><p><span class="muted">—</span></p></div><div class="doc-row"><code>/ras reload</code><p>Przeładowanie RasCore</p><p><code>rascore.admin</code></p></div><div class="doc-row"><code>/pomoc  /help  /ras pomoc</code><p>Pomoc</p><p><span class="muted">—</span></p></div><div class="doc-row"><code>/spawn</code><p>Teleport na spawn serwera</p><p><span class="muted">—</span></p></div><div class="doc-row"><code>/setspawn</code><p>Ustawienie spawnu</p><p><code>rascore.admin</code></p></div><div class="doc-row"><code>/home  /sethome  /delhome  /homes</code><p>Domy gracza. Prawy klik w GUI zmienia nazwę domu, lewy teleportuje</p><p><span class="muted">—</span></p></div><div class="doc-row"><code>/warp</code><p>Warpy serwera (GUI ze stronami)</p><p><span class="muted">—</span></p></div><div class="doc-row"><code>/setwarp  /delwarp</code><p>Tworzenie i usuwanie warpów</p><p><code>rascore.admin</code></p></div><div class="doc-row"><code>/tpa  /tpahere  /tpaccept  /tpdeny</code><p>Prośby o teleportację</p><p><span class="muted">—</span></p></div><div class="doc-row"><code>/tp  /teleport  /tphere</code><p>Teleportowanie graczy</p><p><code>rascore.tp</code></p></div><div class="doc-row"><code>/kit  /kits  /kity</code><p>Otwiera GUI zestawów</p><p><code>rascore.kits.&lt;nazwa&gt;</code></p></div><div class="doc-row"><code>/createkit &lt;nazwa&gt; &lt;cooldown&gt;  /delkit &lt;nazwa&gt;</code><p>Tworzy zestaw z ekwipunku lub usuwa zestaw, np. /createkit Gracz 1m</p><p><code>rascore.admin</code></p></div><div class="doc-row"><code>/invsee &lt;gracz&gt;</code><p>Podgląd i edycja ekwipunku</p><p><code>rascore.invsee</code></p></div><div class="doc-row"><code>/ecsee &lt;gracz&gt;</code><p>Podgląd i edycja enderchesta</p><p><code>rascore.ecsee</code></p></div><div class="doc-row"><code>/craft  /anvil  /ec</code><p>Otwieranie stanowisk. Domyślnie otwarte dla wszystkich; wymaganie permisji włączysz w config.yml</p><p><code>rascore.craft / anvil / ec</code></p></div><div class="doc-row"><code>/day  /night  /time set &lt;day|night&gt;</code><p>Zmiana pory dnia</p><p><code>rascore.admin</code></p></div><div class="doc-row"><code>/helpop &lt;wiadomość&gt;</code><p>Wiadomość do administracji</p><p><code>odbiór: rascore.helpop</code></p></div><div class="doc-row"><code>/rr</code><p>Zarządzanie rangami i permisjami rang</p><p><code>rascore.ranks</code></p></div><div class="doc-row"><code>/gamemode  /gm</code><p>Zmiana trybu gry</p><p><code>rascore.gm</code></p></div><div class="doc-row"><code>/vanish  /v</code><p>Niewidzialność</p><p><code>rascore.vanish</code></p></div><div class="doc-row"><code>/fly</code><p>Latanie</p><p><code>rascore.fly</code></p></div><div class="doc-row"><code>/repair</code><p>Naprawa przedmiotu w ręce lub w ekwipunku</p><p><code>rascore.repair</code></p></div><div class="doc-row"><code>/feed  /heal  /broadcast</code><p>Narzędzia administracyjne</p><p><code>rascore.admin</code></p></div><div class="doc-row"><code>/spawnmob  /enchant  /lightning  /speed  /flyspeed  /glow</code><p>Narzędzia administracyjne</p><p><code>rascore.admin</code></p></div><div class="doc-row"><code>/msg  /reply  /bal  /pay  /afk  /who</code><p>Pozostałe narzędzia gracza</p><p><span class="muted">—</span></p></div><div class="doc-row"><code>/pl</code><p>Informacje o RasCore i autorze</p><p><span class="muted">—</span></p></div></div></section>
+          <section class="doc-section" id="permisje"><h2>Permisje</h2><p class="doc-note">Permisje komend mają domyślnie dostęp op. Wyjątek to /craft, /anvil i /ec, które wymagają permisji dopiero po ustawieniu command-access.&lt;komenda&gt;.require-perm: true w config.yml.</p><div class="doc-table cols-2"><div class="doc-row head"><span>Permisja</span><span>Działanie</span></div><div class="doc-row"><code>rascore.admin</code><p>Ustawianie spawnu i warpów, /feed, /heal, /broadcast, /day, /night, /time set, /ras reload, /spawnmob, /enchant, /lightning, /speed, /flyspeed, /glow oraz /createkit i /delkit</p></div><div class="doc-row"><code>rascore.gm</code><p>/gamemode i /gm</p></div><div class="doc-row"><code>rascore.vanish</code><p>/vanish i /v</p></div><div class="doc-row"><code>rascore.fly</code><p>/fly</p></div><div class="doc-row"><code>rascore.ranks</code><p>Zarządzanie rangami przez /rr</p></div><div class="doc-row"><code>rascore.home.multiple</code><p>Zachowana dla zgodności ze starymi rangami. Limit siedmiu domów obowiązuje wszystkich graczy</p></div><div class="doc-row"><code>rascore.tp</code><p>/tp, /teleport i /tphere</p></div><div class="doc-row"><code>rascore.helpop</code><p>Odbieranie wiadomości z /helpop</p></div><div class="doc-row"><code>rascore.invsee</code><p>Podgląd i edycja ekwipunku gracza</p></div><div class="doc-row"><code>rascore.ecsee</code><p>Podgląd i edycja enderchesta gracza</p></div><div class="doc-row"><code>rascore.repair</code><p>Naprawianie przedmiotu przez /repair</p></div><div class="doc-row"><code>rascore.craft</code><p>/craft, gdy command-access.craft.require-perm jest włączone</p></div><div class="doc-row"><code>rascore.anvil</code><p>/anvil, gdy command-access.anvil.require-perm jest włączone</p></div><div class="doc-row"><code>rascore.ec</code><p>/ec, gdy command-access.ec.require-perm jest włączone</p></div><div class="doc-row"><code>rascore.kits.&lt;nazwa&gt;</code><p>Odbiór zestawu. Nazwa po usunięciu kolorów i normalizacji, np. /createkit &amp;7Gracz 1m tworzy rascore.kits.gracz</p></div></div></section>
+          <section class="doc-section" id="pliki"><h2>Pliki i konfiguracja</h2><div class="doc-table cols-2"><div class="doc-row"><code>config.yml</code><p>język (PL_PL lub EN_US), prefix, cooldowny, format ogłoszeń, wygląd menu, command-access, przełącznik AntyLogOut</p></div><div class="doc-row"><code>guipos.yml</code><p>rozmiary i sloty menu</p></div><div class="doc-row"><code>lang.yml</code><p>tłumaczenia</p></div><div class="doc-row"><code>kits.yml</code><p>zestawy i ich ustawienia</p></div><div class="doc-row"><code>Antylog.yml</code><p>czas walki, bossbar lub actionbar, teksty, blokowane komendy, kara</p></div><div class="doc-row"><code>economy.yml</code><p>salda graczy pod kluczami UUID</p></div></div><p class="doc-note">RasCore rejestruje usługę pl.ras.core.api.RasEconomy w Bukkit ServicesManager (saldo, wpłaty, wypłaty, ustawianie salda, przelewy). Pluginy integrujące potrzebują depend lub softdepend na RasCore.</p></section>
+          <section class="doc-section" id="pobierz"><h2>Pobieranie</h2>
+            <div class="gate" data-gate>
+              <p class="doc-note">Wymagane razem z tym pluginem:</p><ul class="dep-list"><li><a href="rasvault.html">RasVault <span>↗</span></a> <small>wymagany przez RasCore</small></li></ul>
+              <label class="gate-check"><input type="checkbox"><span>Sprawdziłem wymagania, komendy i permisje tego pluginu.</span></label>
+              <div class="gate-actions"><a class="button button-primary is-locked" href="downloads/RasCore-1.2.jar" download data-download-gate aria-disabled="true"><span>Pobierz RasCore v1.2</span><span aria-hidden="true">↓</span></a><small>Zaznacz pole, aby odblokować pobieranie.</small></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer section-wrap">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">R</span><span>Ras<span class="brand-light">Plugins</span></span></a>
+      <p>Tworzy Sch1zVs dla społeczności Minecraft.</p>
+      <div class="footer-right"><button class="copy-chip" type="button" data-copy="rasiuwu"><span>Discord</span><b>rasiuwu</b></button><span>© <span data-year></span> RasPlugins</span><a href="#top">Na górę ↑</a></div>
+    </footer>
+  </body>
+</html>

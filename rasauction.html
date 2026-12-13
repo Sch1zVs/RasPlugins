@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121117">
+    <meta name="author" content="Sch1zVs">
+    <meta name="description" content="RasAuction — komendy, permisje i wymagania domu aukcyjnego dla serwerów Paper.">
+    <title>RasAuction — komendy, permisje i pobieranie | RasPlugins</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css?v=6">
+    <noscript><style>.is-locked{opacity:1;cursor:pointer}</style></noscript>
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top">
+    <div class="page-wipe" aria-hidden="true"><i style="--i:3"></i><i style="--i:2"></i><i style="--i:1"></i><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><b>R</b></div>
+    <div class="page-glow page-glow-top" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="RasPlugins — strona główna"><span class="brand-mark">R</span><span>Ras<span class="brand-light">Plugins</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-menu-toggle><span></span><span></span><span class="sr-only">Menu</span></button>
+      <nav class="nav" id="main-nav" data-nav>
+        <a href="index.html#projects">Wszystkie pluginy</a>
+        <a href="#komendy">Komendy</a>
+        <a href="#permisje">Permisje</a>
+        <a class="nav-cta" href="#pobierz"><span>Pobieranie</span><span aria-hidden="true">↓</span></a>
+      </nav>
+    </header>
+    <main class="doc section-wrap">
+      <a class="doc-back" href="index.html#projects">← Wszystkie pluginy</a>
+      <header class="doc-head">
+        <div>
+          <p class="section-kicker">/ PLUGIN 02</p>
+          <h1>RasAuction <span class="project-version">v0.2.1</span></h1>
+          <p class="doc-lead">Dom aukcyjny dla Paper. Wystawiasz przedmioty, ustawiasz cenę i zarządzasz swoimi ofertami z poziomu GUI. Płatności idą przez ekonomię RasCore.</p>
+        </div>
+        <dl class="doc-facts"><div><dt>Autor</dt><dd>Sch1zVs</dd></div><div><dt>Wersja</dt><dd>0.2.1</dd></div><div><dt>Platforma</dt><dd>Paper 26.2+</dd></div><div><dt>Java</dt><dd>25</dd></div><div><dt>Wymaga</dt><dd>RasCore 1.2+, RasVault 0.2.0+</dd></div><div><dt>Plik</dt><dd>RasAuction-0.2.1.jar</dd></div></dl>
+      </header>
+      <div class="doc-layout">
+        <nav class="doc-toc" aria-label="Spis treści">
+          <a href="#opis">Opis</a><a href="#komendy">Komendy</a><a href="#permisje">Permisje</a><a href="#pliki">Pliki i konfiguracja</a><a href="#pobierz">Pobieranie</a>
+        </nav>
+        <div class="doc-body">
+          <section class="doc-section" id="opis"><h2>Opis</h2><ul class="doc-list"><li>W pasku nawigacji wybierz Dodaj Aukcję, włóż przedmiot do pustego slotu, ustaw cenę i wystaw go.</li><li>W Moje Oferty lewy przycisk myszy wycofuje ofertę, a prawy rozpoczyna zmianę ceny.</li><li>Kliknięcie cudzej aukcji otwiera potwierdzenie zakupu.</li><li>Cena zakupu trafia do sprzedawcy przez API RasCore.</li><li>Limit ceny, liczbę ofert, język i prefix ustawisz w config.yml.</li></ul></section>
+          <section class="doc-section" id="komendy"><h2>Komendy</h2><p class="doc-note">Sprawdź, jakie komendy dodaje plugin i jakiej permisji wymagają.</p><div class="doc-table"><div class="doc-row head"><span>Komenda</span><span>Działanie</span><span>Permisja</span></div><div class="doc-row"><code>/ah</code><p>Otwiera aukcje</p><p><code>brak</code></p></div><div class="doc-row"><code>/rynek</code><p>Alias /ah. Wyłączysz go przez aliases.rynek-enabled w config.yml</p><p><code>brak</code></p></div></div></section>
+          <section class="doc-section" id="permisje"><h2>Permisje</h2><p class="perm-none">BRAK</p></section>
+          <section class="doc-section" id="pliki"><h2>Pliki i konfiguracja</h2><div class="doc-table cols-2"><div class="doc-row"><code>config.yml</code><p>limit ceny, liczba ofert, język, prefix, alias /rynek</p></div><div class="doc-row"><code>lang.yml</code><p>tłumaczenia GUI i wiadomości</p></div><div class="doc-row"><code>auctions.yml</code><p>przedmioty wystawione na sprzedaż</p></div></div></section>
+          <section class="doc-section" id="pobierz"><h2>Pobieranie</h2>
+            <div class="gate" data-gate>
+              <p class="doc-note">Wymagane razem z tym pluginem:</p><ul class="dep-list"><li><a href="rasvault.html">RasVault <span>↗</span></a> <small>wymagany (0.2.0+)</small></li><li><a href="rascore.html">RasCore <span>↗</span></a> <small>wymagany (1.2+)</small></li></ul>
+              <label class="gate-check"><input type="checkbox"><span>Sprawdziłem wymagania, komendy i permisje tego pluginu.</span></label>
+              <div class="gate-actions"><a class="button button-primary is-locked" href="downloads/RasAuction-0.2.1.jar" download data-download-gate aria-disabled="true"><span>Pobierz RasAuction v0.2.1</span><span aria-hidden="true">↓</span></a><small>Zaznacz pole, aby odblokować pobieranie.</small></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer section-wrap">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">R</span><span>Ras<span class="brand-light">Plugins</span></span></a>
+      <p>Tworzy Sch1zVs dla społeczności Minecraft.</p>
+      <div class="footer-right"><button class="copy-chip" type="button" data-copy="rasiuwu"><span>Discord</span><b>rasiuwu</b></button><span>© <span data-year></span> RasPlugins</span><a href="#top">Na górę ↑</a></div>
+    </footer>
+  </body>
+</html>
